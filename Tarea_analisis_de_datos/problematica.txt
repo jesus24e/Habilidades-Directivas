@@ -1,0 +1,17 @@
+Una universidad quiere analizar los datos de rendimiento académico de sus estudiantes para detectar:
+
+• Materias con mayor índice de reprobación
+• Carreras con mayor promedio
+
+• Tendencias por semestre:
+    La moda de las calificaciones.
+    Carrera con promedio alto y bajo 
+    Semestres con menor y mayor promedio por carrera
+
+• Posibles riesgos académico:
+    Alto índice de reprobación 
+    Carreras con bajo promedio general
+    Tendencia negativa en escalificación
+    Semestres más Críticos.
+ 
+Ustedes son el equipo directivo encargado de diseñar el análisis usando Python.
